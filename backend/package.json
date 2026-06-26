@@ -1,0 +1,16 @@
+{
+  "name": "jobtrack-ai-backend",
+  "version": "1.0.0",
+  "description": "Job Application Tracker Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "firebase-admin": "^12.3.0"
+  }
+}
